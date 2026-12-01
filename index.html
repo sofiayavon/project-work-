@@ -1,16 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang=«en»>
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset=«UTF-8»>
+  <meta name=«viewport» content=«width=device-width, initial-scale=1.0»>
   <title>Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel=«stylesheet» href=«style.css»>
 </head>
 <body>
 
-  <header class="top-bar">
+  <header class=«top-bar»>
     <h1>Portfolio</h1>
   </header>
+
+  <main></main>
+
+  <footer class=«footer»>
+    <p>Created by Sofia Yavon</p>
+  </footer>
 
 </body>
 </html>
